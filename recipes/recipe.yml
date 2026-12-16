@@ -20,6 +20,8 @@ modules:
 
   - type: dnf
     repos:
+      enable:
+        - fedora-cisco-openh264
       files:
         add:
           - microsoft-edge.repo
